@@ -2,14 +2,15 @@ name: Zhiyuan Li
 name_zh: 李志圆
 pinyin: [Lǐ, Zhì, Yuán]
 role: Postdoctoral Researcher
-org: Aalto Robot Learning Lab, Aalto University
+org: Finnish Center for Artificial Intelligence (FCAI), Aalto University
 location: Espoo, Finland
 email: zhiyuan.li@aalto.fi
 scholar_url: https://scholar.google.com/citations?user=1GYbhX0AAAAJ
 bio:
   - >-
-    I am a postdoctoral researcher at the <a href="https://rl.aalto.fi/">Aalto Robot Learning Lab</a>,
-    Aalto University, working with Prof. <a href="https://scholar.google.com/citations?user=-2fJStwAAAAJ">Joni Pajarinen</a>.
+    I am a postdoctoral researcher at the <a href="https://fcai.fi/">Finnish Center for Artificial Intelligence (FCAI)</a>,
+    Aalto University, working with Prof. <a href="https://rl.aalto.fi/team/">Joni Pajarinen</a>
+    and Prof. <a href="https://users.ics.aalto.fi/~pemartti/">Pekka Marttinen</a>.
     I study how learning agents coordinate — with each other and with the physical world: multi-agent
     reinforcement learning, object-centric representations of video, and transfer from human video to robot embodiments.
   - >-
