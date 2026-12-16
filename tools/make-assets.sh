@@ -9,7 +9,7 @@ cd "$(dirname "$0")/.."
 SPEC=docs/superpowers/specs/2026-09-30-homepage-redesign
 MOCK="$SPEC/mockup/assets"
 SRC="$SPEC/sources"
-AV="$SPEC/cropped_circle_image.png"
+AV="$SPEC/sources/profile-photo.png"
 OUT=assets/img
 TMP=$(mktemp -d)
 trap 'rm -rf "$TMP"' EXIT

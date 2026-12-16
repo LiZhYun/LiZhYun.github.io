@@ -21,7 +21,7 @@ Other co-authored works are left out on purpose and are reachable through the Go
 | Chinese CV | `assets/pdf/Li_Zhiyuan_CV_zh.pdf` is published as-is. It includes birth year and month, native place (籍贯), mobile number and WeChat ID. This is the owner's explicit choice. It is linked but left out of `sitemap.xml`. |
 | Pages | Home page only. The Publications section has a **Selected / All** toggle and Google Scholar links instead of a separate publications page. |
 | Project links | A 🌐 Project button on every paper with a project page. That includes COMPASS, whose page is still anonymized (see §10). |
-| Photo | The avatar image `cropped_circle_image.png`, a hand-drawn figure already cut to a circle. Not a real photo. |
+| Photo | A real photo since 2026-12-16: a circular head-and-shoulders crop of the owner's IMG_6589.jpg (metadata stripped), kept as `sources/profile-photo.png`. Earlier it was the hand-drawn avatar `cropped_circle_image.png`. |
 | Style | D+ layout. No ribbon background: a soft glow and a dot grid at the top only, and a frosted navbar. Emoji on headings, news items and link buttons. |
 | Supervision | Not on the site; it stays in the CV only. |
 | NeurIPS 2026 | Both NeurIPS 2026 papers are accepted. The owner confirmed this; the retargeting paper was not yet in the neurips.cc data. |
