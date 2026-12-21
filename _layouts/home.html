@@ -91,6 +91,14 @@ layout: default
         {%- endfor %}
       </ul>
     </div>
+    <div class="blk">
+      <h2 class="sec"><span class="emo" aria-hidden="true">🛠️</span><span>Open Source</span></h2>
+      <ul class="rows">
+        {%- for o in site.data.opensource %}
+        <li class="row"><span class="row-dot" aria-hidden="true"></span><span class="row-text"><a href="{{ o.url }}"><strong class="os-name">{{ o.name }}</strong></a> <img class="os-stars" src="https://img.shields.io/github/stars/{{ o.repo }}?style=social" alt="GitHub stars of {{ o.name }}" height="20" loading="lazy"> — {{ o.role }} of {{ o.text }}</span></li>
+        {%- endfor %}
+      </ul>
+    </div>
   </div>
 </section>
 

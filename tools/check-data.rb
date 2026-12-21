@@ -181,7 +181,7 @@ end
 {
   "education" => %w[institution logo degree dates],
   "experience" => %w[institution logo role dates], "awards" => %w[emoji title year],
-  "service" => %w[label text], "teaching" => %w[html]
+  "service" => %w[label text], "teaching" => %w[html], "opensource" => %w[name url repo role text]
 }.each do |name, keys|
   list = load_data(name)
   next unless list

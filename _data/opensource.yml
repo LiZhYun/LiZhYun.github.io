@@ -1,0 +1,5 @@
+- name: BiLerobot
+  url: https://github.com/LiZhYun/BiLerobot
+  repo: LiZhYun/BiLerobot
+  role: Creator and lead developer
+  text: "a bimanual SO100 digital twin integrating LeRobot and ManiSkill for teleoperation, demonstration recording, and policy learning."
