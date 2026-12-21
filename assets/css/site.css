@@ -355,6 +355,8 @@ a.chip { transition: border-color .15s ease, color .15s ease; }
 .row-dot::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: var(--dot); }
 .row-text { flex: 1; min-width: 0; }
 .row-text strong { font-weight: 700; color: var(--ink); }
+.row-text .os-name { color: var(--accent); }
+.os-stars { height: 20px; width: auto; vertical-align: -5px; margin: 0 2px; }
 .row-date { flex: none; font-style: italic; font-size: 13px; color: var(--muted-2); }
 
 /* ---------- card header (news, publications) ---------- */
