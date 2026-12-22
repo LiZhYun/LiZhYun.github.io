@@ -63,7 +63,7 @@ Then run `bundle exec jekyll serve` and open http://127.0.0.1:4000.
 
 ```sh
 tools/build.sh
-ruby tools/check-data.rb --expect-total 16 --expect-selected 6
+ruby tools/check-data.rb --expect-total 17 --expect-selected 7
 ruby tools/check-internal.rb
 ruby tools/check-output.rb
 node tools/contrast.mjs

@@ -78,4 +78,7 @@ pdf_to_png papers/arxiv-2605.30211/res/fig_solution.pdf "$TMP/icc.png"
 to_webp "$TMP/icc.png" "$OUT/pubs/cycle-consistency.webp"
 to_webp "$SRC/ijcnn24.png" "$OUT/pubs/hierarchical-fusion.webp"
 
+pdf_to_png papers/arxiv-2612.35016/figures/fig2_periodic_table.pdf "$TMP/unified.png"
+to_webp "$TMP/unified.png" "$OUT/pubs/unified-marl.webp"
+
 echo "ASSETS BUILT"

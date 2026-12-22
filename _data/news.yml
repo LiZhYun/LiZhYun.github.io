@@ -1,8 +1,11 @@
 # Newest first. date is a quoted "YYYY-MM" or "YYYY". At most one item has new: true.
 # Items with older: true stay hidden until "Show older" is clicked.
+- date: "2026-12"
+  emoji: "📝"
+  new: true
+  html: 'New preprint: <a href="https://arxiv.org/abs/2612.35016">A Unified Perspective on Cooperative Multi-Agent Reinforcement Learning</a>.'
 - date: "2026-09"
   emoji: "🎉"
-  new: true
   html: 'Two papers accepted to NeurIPS 2026: <a href="https://arxiv.org/abs/2609.37297">cross-skeleton motion retargeting</a>, and <a href="https://arxiv.org/abs/2602.02699">Sparsely Supervised Diffusion</a>.'
 - date: "2026"
   emoji: "🧑‍⚖️"

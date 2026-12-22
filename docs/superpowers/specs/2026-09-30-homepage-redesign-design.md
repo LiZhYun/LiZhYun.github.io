@@ -438,3 +438,9 @@ These must pass before the owner sees the preview. Scripts live in `tools/` and 
 - **News:** "Cycle Consistency in Video Object-Centric Learning accepted to BMVC 2026", dated 2026-08. There are now 8 current and 5 older items.
 - **Teaching:** a second line for the guest lecture (Lecture 6, Actor–Critic, advanced part, 2026).
 
+## 12. Update of 2026-12-22 (new preprint)
+
+- Added "A Unified Perspective on Cooperative Multi-Agent Reinforcement Learning" — Zhiyuan Li. arXiv 2026, Preprint, paper https://arxiv.org/abs/2612.35016. It is selected and carries the 🔥 New tag (moved from the NeurIPS retargeting paper). Thumbnail: `figures/fig2_periodic_table.pdf` from the arXiv e-print.
+- The site now lists 17 papers, 7 selected.
+- News: "New preprint: …" dated 2026-12; the NEW pill moved to it from the NeurIPS item.
+

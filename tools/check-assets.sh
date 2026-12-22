@@ -17,7 +17,7 @@ for l in aalto uestc ncepu; do
   [ -s "assets/img/logos/$l.png" ] && ok "logo $l" || bad "assets/img/logos/$l.png missing"
 done
 for t in retargeting sparsely-supervised-diffusion rethinking-ocl compass egoxedit default-recipe \
-         lpmc agentmixer optimappo bpta dms ocra cycle-consistency hierarchical-fusion; do
+         lpmc agentmixer optimappo bpta dms ocra cycle-consistency hierarchical-fusion unified-marl; do
   f="assets/img/pubs/$t.webp"
   if [ ! -s "$f" ]; then bad "$f missing"; continue; fi
   w=$(identify -format '%w' "$f" 2>/dev/null); s=$(stat -c %s "$f")

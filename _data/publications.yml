@@ -1,6 +1,19 @@
 # Newest year first; list order is display order. Fields: spec §4.
 # After adding or removing entries, update the counts in README.md ("Run the checks").
 
+- title: A Unified Perspective on Cooperative Multi-Agent Reinforcement Learning
+  authors: [Zhiyuan Li]
+  venue: arXiv 2026
+  venue_key: arxiv
+  type: Preprint
+  year: 2026
+  selected: true
+  new: true
+  thumb: unified-marl.webp
+  tldr: "A single policy-projection equation, which minimizes an α-divergence between a centralized target policy and a restricted team policy, unifies more than 25 cooperative MARL methods, from policy gradients and value decomposition to sequential updates and optimistic learning."
+  links:
+    paper: https://arxiv.org/abs/2612.35016
+
 - title: "Why Cross-Skeleton Retargeting Is Non-Identifiable: Structural Limits of Generative Motion Models"
   authors: [Zhiyuan Li, Wenyan Yang, Pekka Marttinen, Joni Pajarinen]
   venue: NeurIPS 2026
@@ -8,7 +21,6 @@
   type: Conference
   year: 2026
   selected: true
-  new: true
   thumb: retargeting.webp
   tldr: "Under standard generative objectives, sparse multi-body motion data cannot pin down which source-to-target map a cross-skeleton retargeting model learns, so the paper proposes Source-Instance Fidelity (SIF) to test whether generated motion actually follows its source clip."
   links:
